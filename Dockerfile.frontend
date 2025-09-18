@@ -6,7 +6,7 @@
     RUN apt-get update && apt-get install -y git
     
     # Clone your frontend repo
-    RUN git clone https://github.com/srithars/s111-ecomm-fronteend.git .
+    RUN git clone https://github.com/veeru2005/docker-compose-frontend-skill11.git .
     
     RUN npm install
     RUN npm run build
